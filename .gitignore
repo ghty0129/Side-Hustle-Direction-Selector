@@ -1,7 +1,10 @@
 node_modules
 dist
+.test-build
 .vite
 .npm-cache
+.playwright-browsers
+test-results
 .agents
 .codex
 .git-local
