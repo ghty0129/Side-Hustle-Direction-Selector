@@ -20,6 +20,8 @@ export interface QuestionOption {
   text: string;
   description: string;
   scores: PartialDimensionScores;
+  resultSignals?: ResultType[];
+  resultConflicts?: ResultType[];
 }
 
 export interface Question {
@@ -51,6 +53,12 @@ export interface ScoringResult {
   matchScore: number;
   normalizedScores: DimensionScores;
   rawScores: DimensionScores;
+  displayScores: Record<ResultType, number>;
+  strengths: Dimension[];
+  constraints: Dimension[];
+  answeredCount: number;
+  confidence: 'high' | 'medium' | 'low';
+  scoreGap: number;
 }
 
 export interface ResultProfile {
@@ -63,8 +71,9 @@ export interface ResultProfile {
   goodFitReason: string;
   riskReminder: string;
   firstAction: string;
+  fitConditions: string[];
+  blockers: string[];
   notRecommended: string[];
   projects: string[];
-  trialPlan: string[];
   aiAdvice: string[];
 }
