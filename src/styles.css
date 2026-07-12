@@ -554,3 +554,7 @@ p {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+.report-summary-text {
+  white-space: pre-line;
+  line-height: 1.75;
+}

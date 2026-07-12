@@ -51,7 +51,7 @@ function HomePage() {
         <h1>副业方向选择器</h1>
         <p className="hero-lead">不是所有副业都适合你。先测出你当前阶段最应该优先尝试的方向。</p>
         <div className="hero-panel">
-          <span>18 道题</span>
+          <span>14 道题</span>
           <span>8 个维度</span>
           <span>完整报告</span>
         </div>
@@ -197,7 +197,7 @@ function ResultPage() {
         <section className="hero-card">
           <p className="eyebrow">No Report</p>
           <h1>还没有生成报告</h1>
-          <p className="hero-lead">完成 18 道题后，这里会直接展示你的完整版副业方向报告。</p>
+          <p className="hero-lead">完成 14 道题后，这里会直接展示你的完整版副业方向报告。</p>
           <button className="primary-button" type="button" onClick={() => navigate('/quiz')}>
             开始测试
           </button>
